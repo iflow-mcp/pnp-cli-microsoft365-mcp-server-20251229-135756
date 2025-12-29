@@ -1,0 +1,16 @@
+[2025-12-29 13:58:24] [INFO] 开始处理项目: pnp-cli-microsoft365-mcp-server-20251229-135756
+[2025-12-29 13:58:33] [INFO] 阅读代码完成: Node.js/TypeScript项目
+[2025-12-29 13:58:33] [INFO] 项目类型: Node.js/TypeScript
+[2025-12-29 13:58:33] [INFO] 入口文件: dist/index.js
+[2025-12-29 13:58:33] [INFO] 传输协议: stdio
+[2025-12-29 13:58:33] [SUCCESS] 阅读分析项目结构完成
+[2025-12-29 13:58:52] [INFO] 修改package.json: name改为@iflow-mcp/pnp_cli-microsoft365-mcp-server
+[2025-12-29 13:58:52] [SUCCESS] 修改配置文件完成
+[2025-12-29 13:59:00] [INFO] 检查shebang: 已存在#!/usr/bin/env node
+[2025-12-29 13:59:00] [SUCCESS] 修复问题完成
+[2025-12-29 13:59:15] [INFO] 安装依赖完成
+[2025-12-29 13:59:15] [INFO] 构建项目完成: npm run build
+[2025-12-29 13:59:15] [SUCCESS] 构建项目完成
+[2025-12-29 13:59:28] [INFO] 本地测试完成: 成功检测到3个工具
+[2025-12-29 13:59:28] [INFO] 工具列表: m365_get_commands, m365_get_command_docs, m365_run_command
+[2025-12-29 13:59:28] [SUCCESS] 本地测试完成
